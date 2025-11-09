@@ -51,10 +51,6 @@ pub fn pricing() -> Html {
 
 fn pricing_style() -> String {
     r#"
-    .pricing-container {
-        padding: 2rem;
-        background-color: #6b6868ff;
-    }
     .pricing h1 {
         font-size: 2.5rem;
         margin-bottom: 1rem;
